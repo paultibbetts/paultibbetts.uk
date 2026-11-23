@@ -3,7 +3,9 @@
   "extends": ["config:recommended"],
   "timezone": "Europe/London",
   "labels": ["dependencies"],
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "configMigration": true,
   "rangeStrategy": "replace",
   "schedule": [
